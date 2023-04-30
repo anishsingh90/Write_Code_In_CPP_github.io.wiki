@@ -42,12 +42,6 @@ int main(){
 			cout << "Vowel";
 			break;
 			
-			case 'y':
-			cout << "Vowel";
-			break;
-			case 'Y':
-			cout << "Vowel";
-			break;
 			
 			default :
 				cout << "Consonant";
