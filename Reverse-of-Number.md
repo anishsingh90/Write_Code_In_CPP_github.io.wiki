@@ -14,3 +14,9 @@ int main(){
 	cout << "Reverse is :" << sum;
 	return 0;
 }
+
+/*Output
+Enter a number
+435435
+Reverse is :534534
+*/
